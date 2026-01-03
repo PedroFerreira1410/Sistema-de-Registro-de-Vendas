@@ -1,0 +1,40 @@
+---------- REGISTRO DE VENDA ----------
+===============================
+Vendedor: Pedro
+Produto: Capinha de celular
+Quantidade vendida de Capinha de celular: 6
+Preço unitário: 15.00
+Receita: 90.00
+===============================
+---------- REGISTRO DE VENDA ----------
+===============================
+Vendedor: Henrique
+Produto: Pelicula de celular
+Quantidade vendida de Pelicula de celular: 5
+Preço unitário: 10.00
+Receita: 50.00
+===============================
+---------- REGISTRO DE VENDA ----------
+===============================
+Vendedor: Alvarenga
+Produto: Fone de ouvido
+Quantidade vendida de Fone de ouvido: 4
+Preço unitário: 12.00
+Receita: 48.00
+===============================
+---------- REGISTRO DE VENDA ----------
+===============================
+Vendedor: Ferreira
+Produto: Carregador usb-c
+Quantidade vendida de Carregador usb-c: 3
+Preço unitário: 15.00
+Receita: 45.00
+===============================
+---------- REGISTRO DE VENDA ----------
+===============================
+Vendedor: Pedro
+Produto: Celular
+Quantidade vendida de Celular: 5
+Preço unitário: 1500.00
+Receita: 7500.00
+===============================
